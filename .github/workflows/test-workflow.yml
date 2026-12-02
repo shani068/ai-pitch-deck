@@ -1,15 +1,12 @@
 name: Test Workflow
 on:
   push:
-  workflow_dispatch:
+  pull_request:
+    branches:
+      - main
 jobs:
   hello-job:
     runs-on: ubuntu-latest
     steps:
       - name: "welcome"
         run: echo "welcome to my first github action world"
-  second-job:
-    runs-on: ubuntu-latest
-    steps:
-      - name: "welcome"
-        run: echo "welcome to my second github action world"
