@@ -4,12 +4,12 @@ on:
   workflow_dispatch:
 jobs:
   hello-job:
-    run-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: "welcome"
         run: echo "welcome to my first github action world"
   second-job:
-    run-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: "welcome"
         run: echo "welcome to my second github action world"
